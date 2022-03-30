@@ -1,0 +1,10 @@
+= Informationの書き方
+
+.例.txt
+----
+@2022-03-30 [bookmark] Webページ名 \語A \語B
+ // <1>
+https://some-url // <2>
+----
+<1> ヘッダ行
+<2> データ行
