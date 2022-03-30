@@ -44,6 +44,6 @@ Informationのヘッダ行がデータと疎結合であるため、ヘッダ行
 
 関連性を `[type]` のように記述するよう考えたが、 `type: ` の方が可読性が高く分かりやすいかもしれない。[mark](記号は極力少なくして、自然言語に近づける。)
 
-`verb: subject \c \d`  
+`verb: subject \c \d` +
 `[verb] subject \c \d`
 
